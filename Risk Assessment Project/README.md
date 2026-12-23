@@ -103,7 +103,7 @@ A control only lowers a score if it truly reduces likelihood or impact.
 
 ## What is in the workbook
 
-**[Cybersecurity_Risk_Register.xlsx](Risk_Register.xlsx)**
+**[Risk_Register.xlsx](Risk_Register.xlsx)**
 
 To open it, click the file name and then the download button.
 
